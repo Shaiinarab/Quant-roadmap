@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b121a">
+<meta name="description" content="نقشه‌راه مالی کمی در زند؛ ریاضی، آمار، داده مالی، اقتصادسنجی، مدل‌سازی ریسک، پژوهش فرضیه‌محور و بک‌تست قابل بازتولید.">
+<meta property="og:title" content="Quantitative Finance Roadmap | Zand Financial Systems Lab">
+<meta property="og:description" content="نقشه‌راه مالی کمی در زند؛ ریاضی، آمار، داده مالی، اقتصادسنجی، مدل‌سازی ریسک، پژوهش فرضیه‌محور و بک‌تست قابل بازتولید.">
+<meta property="og:url" content="https://shaiinarab.github.io/Quant-workshop/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://shaiinarab.github.io/Quant-workshop/">
+<title>Quantitative Finance Roadmap | Zand Financial Systems Lab</title>
+<style>
+:root{color-scheme:dark;--bg:#0b121a;--panel:#111d28;--panel2:#172634;--line:#263b4a;--text:#eaf1f4;--muted:#9aabb7;--accent:#a8bbff;--radius:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 82% 0%,#1a3540 0,transparent 34rem),radial-gradient(ellipse at 8% 30%,#20233d 0,transparent 30rem),var(--bg);color:var(--text);font-family:Vazirmatn,"Noto Sans Arabic",Tahoma,system-ui,sans-serif;line-height:1.9}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}.skip{position:absolute;top:-3rem;right:1rem;background:var(--accent);color:#071018;padding:8px 14px;border-radius:8px;z-index:20}.skip:focus{top:12px}.top{border-bottom:1px solid var(--line);font-size:11px;color:var(--muted);padding:8px 18px;display:flex;justify-content:space-between;gap:12px}.top b{color:var(--accent);letter-spacing:.1em;direction:ltr}.header{position:sticky;top:0;z-index:10;background:#0b121aeF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;direction:ltr;letter-spacing:.08em}.mark{width:38px;height:38px;border:1px solid var(--accent);border-radius:11px;display:grid;place-items:center;color:var(--accent);font-size:21px}.brand small{display:block;color:var(--muted);font-size:10px;font-weight:500;letter-spacing:0;text-align:right}.navlinks{display:flex;gap:20px;color:#b9c8d0;font-size:12px}.navlinks a:hover,.ecosystem a:hover{color:var(--accent)}.nav-cta{border:1px solid #536a6f;border-radius:999px;padding:7px 12px;color:var(--accent);font-size:12px}.hero{padding:74px 0 52px}.eyebrow{font:11px system-ui;letter-spacing:.18em;color:var(--accent);direction:ltr;text-align:right}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}.hero h1{font-size:clamp(38px,5vw,68px);line-height:1.25;letter-spacing:-.04em;margin:14px 0}.hero h1 em{font-style:normal;color:var(--accent)}.lead{max-width:680px;color:#b9c7ce;font-size:16px}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.btn{display:inline-flex;padding:11px 16px;border:1px solid var(--line);border-radius:11px;font-size:13px;font-weight:800}.primary{background:var(--accent);border-color:var(--accent);color:#09131a}.secondary{background:var(--panel)}.hero-panel{border:1px solid #334d5c;border-radius:25px;padding:24px;background:linear-gradient(145deg,#172b38,#101a25);min-height:280px;position:relative;overflow:hidden}.hero-panel:before{content:"";position:absolute;width:245px;height:245px;border:1px solid #ffffff20;border-radius:50%;left:-70px;top:-82px;box-shadow:0 0 0 28px #ffffff08,0 0 0 56px #ffffff05}.panel-label{position:relative;color:var(--accent);font:11px system-ui;letter-spacing:.16em;direction:ltr}.panel-title{position:relative;font-size:27px;font-weight:900;margin:35px 0 5px}.panel-copy{position:relative;color:var(--muted);font-size:13px;max-width:330px}.stat-row{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:32px}.stat{border-top:1px solid #3a5260;padding-top:10px}.stat b{display:block;color:var(--accent);font:700 19px system-ui;direction:ltr}.stat span{font-size:10px;color:var(--muted)}.section{padding:72px 0}.section.alt{background:#0e1923;border-block:1px solid #1e303d}.head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:26px}.kicker{color:var(--accent);font:11px system-ui;letter-spacing:.15em;direction:ltr;text-align:right}.section h2{font-size:clamp(27px,4vw,40px);line-height:1.4;margin:8px 0}.head p{max-width:460px;color:var(--muted);font-size:13px;margin:0}.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.tag{border:1px solid #354b5a;color:#c5d2d7;background:#111e29;border-radius:999px;padding:6px 12px;font-size:11px}.modules{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.module,.project-panel,.delivery-panel{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,#142431,#101a24);padding:21px}.module .num{font:10px system-ui;letter-spacing:.15em;color:var(--accent);direction:ltr}.module h3{margin:10px 0 7px;font-size:18px}.module p{font-size:12px;color:#b1c0c8;margin:0 0 10px}.module small{display:block;color:var(--muted);font-size:11px;border-top:1px solid #2b3d4a;padding-top:10px}.module small b{color:var(--accent)}.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.project-panel h3{margin:0 0 10px}.project-panel p{color:var(--muted);font-size:13px}.project-panel ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}.project-panel li{display:grid;gap:2px;border-bottom:1px solid #293d4b;padding-bottom:10px}.project-panel li:last-child{border:0}.project-panel li b{font-size:13px}.project-panel li span{font-size:12px;color:var(--muted)}.delivery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.delivery-panel h3{margin:0 0 7px;font-size:17px}.delivery-panel p{margin:0;color:var(--muted);font-size:12px}.note{margin-top:16px;border-right:3px solid var(--accent);background:#ffffff08;padding:13px 16px;border-radius:8px;color:#c3d0d5;font-size:12px}.sources{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.source{border:1px solid var(--line);border-radius:13px;background:#111d28;padding:14px;display:grid;gap:4px}.source:hover{border-color:var(--accent)}.source b{font-size:13px;color:var(--accent)}.source span{font-size:11px;color:var(--muted)}.ecosystem{display:flex;flex-wrap:wrap;gap:11px 18px;margin-top:24px}.ecosystem a{font-size:12px;color:#c2d0d6;text-decoration:underline;text-underline-offset:4px}.footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.ltr{direction:ltr;unicode-bidi:isolate}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.modules{grid-template-columns:repeat(2,1fr)}.head{display:block}.head p{margin-top:10px}.navlinks{display:none}.sources{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.wrap{width:calc(100% - 28px)}.hero{padding-top:48px}.hero h1{font-size:42px}.section{padding:55px 0}.modules,.project-grid,.delivery-grid,.sources{grid-template-columns:1fr}.top span:nth-child(2){display:none}.hero-panel{min-height:250px}.stat-row{margin-top:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+@media print{.header,.actions{display:none}body{background:#fff;color:#111}.module,.project-panel,.delivery-panel,.source{break-inside:avoid;background:#fff;color:#111}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">رفتن به محتوای اصلی</a>
+<div class="top"><b>ZAND / FINANCIAL SYSTEMS LAB</b><span>QUANTITATIVE FINANCE · DATA · RISK</span><span>نقشه‌راه آموزشی · نسخه پایلوت</span></div>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="#top"><span class="mark">∑</span><span>QUANT / RESEARCH<small>آزمایشگاه مالی و فناوری زند</small></span></a>
+<nav class="navlinks" aria-label="ناوبری"><a href="#roadmap">نقشه‌راه</a><a href="#projects">پروژه‌ها</a><a href="#delivery">اجرا</a><a href="#sources">منابع</a></nav>
+<a class="nav-cta" href="#roadmap">شروع مسیر ↙</a>
+</div></header>
+<main id="main">
+<section class="hero" id="top"><div class="wrap hero-grid">
+<div><div class="eyebrow">QUANTITATIVE FINANCE · DATA · RISK</div><h1>بازار را با داده<br><em>بفهم؛ نه با حدس.</em></h1><p class="lead">مسیر پژوهش کمی برای اندازه‌گیری، مدل‌سازی و آزمون فرضیه‌های مالی. خروجی مطلوب، نوت‌بوک و گزارش قابل بازتولید است؛ نه سیگنال معامله یا وعده سود.</p>
+<div class="actions"><a class="btn primary" href="#roadmap">مشاهده مراحل ↙</a><a class="btn secondary" href="https://github.com/Shaiinarab/Quant-workshop/blob/main/README.md" target="_blank" rel="noopener">مستندات و جزئیات ↗</a></div>
+<div class="tag-row"><span class="tag">Probability & Statistics</span><span class="tag">Financial Data</span><span class="tag">Econometrics</span><span class="tag">Portfolio Risk</span><span class="tag">Backtesting</span><span class="tag">Research</span></div></div>
+<div class="hero-panel"><div class="panel-label">LEARN → RESEARCH → BUILD</div><div class="panel-title">DATA → HYPOTHESIS → EVIDENCE</div><p class="panel-copy">فرضیه را قبل از نتیجه بنویس، کیفیت داده را بررسی کن و عملکرد را خارج از نمونه بسنج.</p>
+<div class="stat-row"><div class="stat"><b>12</b><span>هفته پایلوت</span></div><div class="stat"><b>3</b><span>مسیر تخصصی</span></div><div class="stat"><b>0</b><span>بودجه الزامی</span></div></div></div>
+</div></section>
+<section class="section" id="roadmap"><div class="wrap"><div class="head"><div><div class="kicker">01 / ROADMAP</div><h2>از مبانی تا خروجی قابل بررسی</h2></div><p>از ابزارهای ریاضی و آشنایی با بازار شروع می‌کنیم؛ بعد کیفیت داده، آمار، سری زمانی، ریسک و اعتبارسنجی پژوهش را یاد می‌گیریم.</p></div><div class="modules">
+    <article class="module">
+      <span class="num">STEP 01</span>
+      <h3>ریاضی و محیط پژوهش</h3>
+      <p>احتمال، آمار، جبر خطی مقدماتی، Python، Jupyter و محاسبات عددی.</p>
+      <small><b>خروجی:</b> نوت‌بوک محاسبات پایه و نمودار.</small>
+    </article>
+    <article class="module">
+      <span class="num">STEP 02</span>
+      <h3>بازارها و ابزار مالی</h3>
+      <p>سهام، اوراق، ارز، کالا، مشتقه، نقدشوندگی، ساختار بازار و سفارش.</p>
+      <small><b>خروجی:</b> نقشه یک بازار و داده‌های لازم.</small>
+    </article>
+    <article class="module">
+      <span class="num">STEP 03</span>
+      <h3>داده و کیفیت زمانی</h3>
+      <p>بازده، تعدیل قیمت، timestamp، داده گمشده، survivorship و look-ahead bias.</p>
+      <small><b>خروجی:</b> گزارش کیفیت مجموعه‌داده.</small>
+    </article>
+    <article class="module">
+      <span class="num">STEP 04</span>
+      <h3>آمار و اقتصادسنجی</h3>
+      <p>توزیع، برآورد، آزمون فرض، رگرسیون، خودهمبستگی و ایستایی.</p>
+      <small><b>خروجی:</b> تحلیل آماری با فرضیه از پیش ثبت‌شده.</small>
+    </article>
+    <article class="module">
+      <span class="num">STEP 05</span>
+      <h3>سری زمانی و مدل‌سازی</h3>
+      <p>مدل‌های پایه سری زمانی، تغییرپذیری، نوسان و روش‌های پیش‌بینی.</p>
+      <small><b>خروجی:</b> مقایسه مدل ساده و مدل پیشرفته‌تر.</small>
+    </article>
+    <article class="module">
+      <span class="num">STEP 06</span>
+      <h3>سبد و مدیریت ریسک</h3>
+      <p>تنوع‌بخشی، کوواریانس، همبستگی، drawdown، VaR، CVaR و stress test.</p>
+      <small><b>خروجی:</b> گزارش ریسک سبد فرضی.</small>
+    </article>
+    <article class="module">
+      <span class="num">STEP 07</span>
+      <h3>طراحی پژوهش کمی</h3>
+      <p>فرضیه، عامل، baseline، معیار ارزیابی، multiple testing و کنترل سوگیری.</p>
+      <small><b>خروجی:</b> طرح پژوهشی یک‌صفحه‌ای.</small>
+    </article>
+    <article class="module">
+      <span class="num">STEP 08</span>
+      <h3>بک‌تست و انتشار</h3>
+      <p>out-of-sample، walk-forward، کارمزد، slippage، reproducibility و بازبینی همتا.</p>
+      <small><b>خروجی:</b> نوت‌بوک و گزارش نتیجه با محدودیت‌ها.</small>
+    </article></div></div></section>
+<section class="section alt" id="projects"><div class="wrap"><div class="head"><div><div class="kicker">02 / PROJECT STUDIO</div><h2>دانش را به نمونه واقعی تبدیل کن</h2></div><p>پروژه‌ها باید کوچک، مستند، قابل بازبینی و متناسب با ابزارهای در دسترس باشند. نمونه‌سازی در محیط آزمایشی یا با داده مجاز انجام می‌شود.</p></div><div class="project-grid">
+<div class="project-panel"><h3>پروژه‌های پیشنهادی</h3><ul><li><b>داشبورد ریسک</b><span>نوسان، همبستگی و drawdown برای سبد فرضی.</span></li><li><b>آزمون یک فرضیه</b><span>مقایسه baseline و مدل با داده خارج از نمونه.</span></li><li><b>بازتولید پژوهش</b><span>بازسازی یک نتیجه علمی با نسخه‌بندی داده و کد.</span></li><li><b>تحلیل داده آن‌چین</b><span>اندازه‌گیری نقدینگی و ریسک پروتکل DeFi با داده عمومی.</span></li></ul></div>
+<div class="project-panel"><h3>خروجی هر تیم</h3><p>هر تیم پرسش پژوهشی، منبع و نسخه داده، baseline، فرض‌ها، معیار ارزیابی، نوت‌بوک قابل اجرا و گزارشی از محدودیت‌ها و سوگیری‌های محتمل ارائه می‌کند.</p><p><b>معیار ارزیابی:</b> کیفیت مسئله، روش، صحت فنی، مستندسازی، توجه به ریسک و توان توضیح محدودیت‌ها؛ نه سود فرضی یا پیچیدگی ظاهری.</p></div>
+</div></div></section>
+<section class="section" id="delivery"><div class="wrap"><div class="head"><div><div class="kicker">03 / CAMPUS PILOT</div><h2>مقیاس‌پذیر با منابع محدود</h2></div><p>این پایلوت برای جامعه دانشجویی طراحی شده است؛ ظرفیت و امکانات واقعی باید پیش از انتشار تقویم نهایی تأیید شوند.</p></div>
+<div class="delivery-grid">
+<article class="delivery-panel"><h3>ساختار ۱۲ هفته‌ای</h3><p>هفته ۱ آشنایی و انتخاب مسیر؛ هفته ۲ مبانی مشترک؛ هفته‌های ۳ تا ۷ هسته تخصصی؛ هفته‌های ۸ تا ۱۰ پروژه؛ هفته ۱۱ بازبینی؛ هفته ۱۲ ارائه.</p></article>
+<article class="delivery-panel"><h3>تیم و منتورینگ</h3><p>سه راهبر مسیر و یک هماهنگ‌کننده در تیم دانشجویی. جلسه گروهی هفتگی استاد مشاور، مشروط به هماهنگی و تأیید رسمی.</p></article>
+<article class="delivery-panel"><h3>ظرفیت و تجهیزات</h3><p>هدف ۱۰۰ عضو در مجموع ترم؛ کمتر از ۲۰ رایانه؛ تمرین تیمی و چرخشی؛ بودجه صفر؛ محل اجرا و دسترسی به تجهیزات هنوز قطعی نیست.</p></article>
+</div>
+<div class="note">پروژه‌ها برای آموزش و پژوهش‌اند؛ اجرای زنده استراتژی با پول واقعی، مدیریت سرمایه و توصیه معاملاتی خارج از محدوده برنامه است. هیچ سرویس مالی واقعی یا داده شخصی بدون مجوز در پروژه‌ها استفاده نمی‌شود.</div>
+</div></section>
+<section class="section alt" id="sources"><div class="wrap"><div class="head"><div><div class="kicker">04 / PRIMARY SOURCES</div><h2>از منبع اولیه شروع کن</h2></div><p>ابزارها و منابع ممکن است از نظر دسترسی یا شرایط استفاده تغییر کنند. تاریخ بررسی و محدودیت هر منبع را در مستندات پروژه ثبت کنید.</p></div><div class="sources"><a class="source" href="https://www.quantconnect.com/docs/v2/cloud-platform/backtesting/research-guide" target="_blank" rel="noopener noreferrer"><b>QuantConnect · Research Guide ↗</b><span>فرضیه‌محوری، overfitting و محدودیت پارامترها.</span></a><a class="source" href="https://www.quantconnect.com/docs/v2/cloud-platform/research-pipeline" target="_blank" rel="noopener noreferrer"><b>QuantConnect · Research Pipeline ↗</b><span>مراحل ایده تا پژوهش، بک‌تست و paper trading.</span></a><a class="source" href="https://fred.stlouisfed.org/" target="_blank" rel="noopener noreferrer"><b>FRED ↗</b><span>سری‌های زمانی اقتصاد کلان.</span></a><a class="source" href="https://data.worldbank.org/" target="_blank" rel="noopener noreferrer"><b>World Bank Open Data ↗</b><span>شاخص‌های اقتصاد، توسعه و بازار.</span></a><a class="source" href="https://www.sec.gov/edgar" target="_blank" rel="noopener noreferrer"><b>SEC EDGAR ↗</b><span>گزارش‌ها و افشاهای شرکت‌ها.</span></a><a class="source" href="https://www.statsmodels.org/" target="_blank" rel="noopener noreferrer"><b>statsmodels ↗</b><span>ابزارهای آمار و اقتصادسنجی در Python.</span></a></div>
+<nav class="ecosystem" aria-label="سه مسیر جامعه مالی زند">
+<a href="https://github.com/Shaiinarab/Fintech-roadmap">FinTech Roadmap</a>
+<a href="https://github.com/Shaiinarab/Quant-workshop">Quantitative Finance Roadmap</a>
+<a href="https://github.com/Shaiinarab/web3-roadmap">Web3 &amp; DeFi Roadmap</a>
+<a href="https://shaiinarab.github.io/zand-ce-association/">پورتال انجمن علمی مهندسی کامپیوتر زند</a>
+</nav>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap foot"><span>© 2026 · Zand Financial Systems Lab · پروژه آموزشی دانشجویی</span><a href="#top">بازگشت به بالا ↑</a><span class="ltr">LEARN / QUESTION / BUILD</span></div></footer>
+</body></html>
