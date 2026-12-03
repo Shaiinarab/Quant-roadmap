@@ -142,3 +142,18 @@
 فایل سایت در `index.html` است. برای انتشار اولیه، یک‌بار در GitHub وارد **Settings → Pages** شو و در بخش **Build and deployment**، گزینه **GitHub Actions** را به‌عنوان Source انتخاب کن. سپس از بخش **Actions**، workflow با نام **Deploy static roadmap to GitHub Pages** را اجرا کن. پس از انتشار موفق، هر push به شاخه `main` سایت را به‌روزرسانی می‌کند.
 
 Workflow نمی‌تواند Pages را در مخزن جدید به‌صورت خودکار فعال کند؛ فعال‌سازی اولیه باید از تنظیمات مخزن انجام شود.
+
+
+## اتصال به اکوسیستم Zand CE
+
+این مسیر مستقل است، اما از هسته مشترک مهارت‌ها و معیارهای تحویل در [Zand CE Hub](https://shaiinarab.github.io/zand-ce-association/) و [معماری یادگیری میان‌رشته‌ای](https://github.com/Shaiinarab/zand-ce-association/blob/main/06-research/learning-architecture.md) پیروی می‌کند.
+
+- [Workshop Zero — AI & Agent Engineering](https://shaiinarab.github.io/workshop-zero/)
+- [Bootcraft — Systems & Linux](https://shaiinarab.github.io/bootcraft-workshops/)
+- [Zand Researcher — Research Skills](https://shaiinarab.github.io/zand-researcher/)
+- [CE English — Technical English](https://shaiinarab.github.io/ce-english/)
+- [Web3 & DeFi Roadmap](https://shaiinarab.github.io/web3-roadmap/)
+- [Quantitative Finance Roadmap](https://shaiinarab.github.io/Quant-roadmap/)
+- [FinTech Roadmap](https://shaiinarab.github.io/Fintech-roadmap/)
+
+تیم‌های پروژه بر اساس مسئله شکل می‌گیرند؛ دانشجوها می‌توانند از چند مسیر عضو بگیرند و با Project Brief، interfaceهای روشن و بازبینی همتا همکاری کنند.
